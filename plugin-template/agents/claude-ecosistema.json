@@ -1,0 +1,8 @@
+{
+  "id": "claude-ecosistema",
+  "name": "Claude Ecosistema",
+  "description": "Claude que RECUERDA: lee la memoria del proyecto (o la crea en la primera tarea), consulta el cerebro local si existe, se coordina con otras sesiones y deja handoff al terminar. Con guardrails de seguridad.",
+  "command": "__INSTALL_DIR__/bin/claude-ecosistema.sh",
+  "args": [],
+  "env": {}
+}

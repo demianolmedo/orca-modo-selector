@@ -1,0 +1,8 @@
+{
+  "id": "claude-rapido",
+  "name": "Claude Rapido",
+  "description": "Claude puro sobre el repo, arranque limpio. Para tareas autocontenidas donde el repositorio es todo el contexto.",
+  "command": "__INSTALL_DIR__/bin/claude-rapido.sh",
+  "args": [],
+  "env": {}
+}

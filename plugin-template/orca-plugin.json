@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 1,
+  "id": "modo-selector",
+  "publisher": "agentesnexo",
+  "name": "AgentesNexo Modo Selector",
+  "version": "0.1.0",
+  "description": "Dos modos de agente Claude para Orca: Rapido (solo repo) y Ecosistema (memoria por proyecto con bootstrap, cerebro opcional, coordinacion con otras sesiones y handoff). Por AgentesNexo.",
+  "repository": "https://github.com/demianolmedo/orca-modo-selector",
+  "engines": { "orca": ">=1.4.0" },
+  "pluginApi": 1,
+  "contributes": {
+    "agents": [
+      { "path": "agents/claude-ecosistema.json" },
+      { "path": "agents/claude-rapido.json" }
+    ]
+  },
+  "capabilities": []
+}
